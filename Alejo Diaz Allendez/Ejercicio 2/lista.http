@@ -1,0 +1,25 @@
+@url = http://localhost:3000
+
+### Crear cálculo
+POST {{url}}/lista
+Content-Type: application/json
+
+{
+  "nombre": "Diaz",
+  "notas": [3,5,2] 
+
+}
+
+### Editar
+PUT {{url}}/lista
+Content-Type: application/json
+
+{
+    "nombre": "Alejo",
+    "nuevoNombre": "Santiago Diaz",
+    "notas": [8,7,9]
+    
+}
+
+### Listar cálculos
+GET {{url}}/lista
