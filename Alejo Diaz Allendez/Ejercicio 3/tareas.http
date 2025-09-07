@@ -1,0 +1,29 @@
+@url = http://localhost:3000
+
+
+### Crear tarea (explicita)
+POST {{url}}/tareas
+Content-Type: application/json
+
+{
+  "nombre": "Hacer TPs",
+  "completada": false
+}
+
+### Listar todas
+GET {{url}}/tareas
+
+### Tareas completadas
+GET {{url}}/tareas?completada=true
+
+### Tareas no completadas
+GET {{url}}/tareas?completada=false
+
+### Modificar tareas
+PUT {{url}}/tareas
+Content-Type: application/json
+
+{
+    "nombre": "Hacer TPs",
+    "completada": true
+}
